@@ -211,3 +211,7 @@ Linux kernel components retain their respective licensing requirements. kMOARCHY
 kMOARCHY aims to preserve the functionality and foundations of Linux while developing its own operating system identity and system integration.
 
 **kMOARCHY Linux — Built from the kernel up.**
+**Created by:** Motasim Cherrati  
+**Project:** kMOARCHY Linux  
+**Role:** Founder & Lead Developer.
+
